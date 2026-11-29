@@ -240,11 +240,7 @@ venv/
 
 db.sqlite3
 
-ai_service/
-
 *.DS_Store
-
-models/
 
 __pycache__/
 
